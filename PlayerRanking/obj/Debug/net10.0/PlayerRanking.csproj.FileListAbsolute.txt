@@ -1,0 +1,14 @@
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/bin/Debug/net10.0/PlayerRanking
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/bin/Debug/net10.0/PlayerRanking.deps.json
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/bin/Debug/net10.0/PlayerRanking.runtimeconfig.json
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/bin/Debug/net10.0/PlayerRanking.dll
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/bin/Debug/net10.0/PlayerRanking.pdb
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/PlayerRanking.GeneratedMSBuildEditorConfig.editorconfig
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/PlayerRanking.AssemblyInfoInputs.cache
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/PlayerRanking.AssemblyInfo.cs
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/PlayerRanking.csproj.CoreCompileInputs.cache
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/PlayerRanking.dll
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/refint/PlayerRanking.dll
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/PlayerRanking.pdb
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/PlayerRanking.genruntimeconfig.cache
+/Users/patrykgrolik/Desktop/PlayerRanking/PlayerRanking/obj/Debug/net10.0/ref/PlayerRanking.dll
